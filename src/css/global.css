@@ -127,7 +127,7 @@ body{
 
 
 .hero__description{
-    color: var(--color-secondary);
+    color: var(--color-text-muted);
     font-size: 1.8rem;
     margin-bottom: 3.2rem;
 }
